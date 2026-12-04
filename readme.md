@@ -1,3 +1,6 @@
+# APPLICATION DEPRECIATED
+please check out AV1917's fork https://github.com/AV1917/ObsidianAndroidWidget for more up-to-date and stable version of the application.
+
 # ObsidianAndroidWidget
 
 Android home-screen widget for displaying Obsidian notes on Android.
